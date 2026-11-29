@@ -1,1 +1,10 @@
 #include <string>
+#include <iostream>
+Week 1 Challenges
+int main()
+{
+std::cout << "Hello Full Sail!\n";
+std::cin.get();
+}
+
+
